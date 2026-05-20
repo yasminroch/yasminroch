@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Yasmin Vitória
 
-### AI • Data • Machine Learning • Backend
+### AI • Data Analytics • Data Science • Machine Learning • Deep Learning
 
 ---
 
