@@ -4,6 +4,9 @@
 
 ---
 
+## Profile Views
+![](https://komarev.com/ghpvc/?username=yasminroch&style=flat-square&color=blue)
+
 ## 🚀 Tech Stack
 
 <p align="left">
