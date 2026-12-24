@@ -49,9 +49,9 @@
 
 </p>
 
+## GitHub stats
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=yasminroch&theme=tokyonight&row=1&column=6"/>
+<p>
+  <img height="130" alt="Yasmin's GitHub stats" src="https://github-stats-extended.vercel.app/api?username=yasminroch&show_icons=true&theme=tokyonight&hide_rank=true&include_all_commits=true&hide_border=true&hide=stars,contribs"/>
+  <img height="130" alt="Yasmin's most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yasminroch&layout=compact&theme=tokyonight&hide=jupyter%20notebook,html,css&hide_border=true"/>
 </p>
