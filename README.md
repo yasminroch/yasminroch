@@ -4,7 +4,7 @@
 
 ### AI • Data Analytics • Data Science • Machine Learning • Deep Learning
 
-<p>I turn data into products people can use, from pipelines and dashboards to machine learning and generative AI applications. I'm especially interested in genAI, computer vision and brain-computer interfaces.</p>
+<p>I turn data into products people can use, from pipelines and dashboards to machine learning and generative AI applications. I'm especially interested in predictive modeling, genAI, computer vision and brain-computer interfaces.</p>
 
 ![](https://komarev.com/ghpvc/?username=yasminroch&style=flat-square&color=blue)
 
