@@ -1,3 +1,5 @@
+<img src="./dust.svg" width="100%" alt="Machine Learning, Generative AI, Computer Vision, Neurotechnology and Data Analytics"/>
+
 # 👋 Hello, I'm Yasmin Vitória
 
 ### AI • Data Analytics • Data Science • Machine Learning • Deep Learning
